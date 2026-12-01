@@ -1,33 +1,46 @@
-# Real-World Scale 247 Dataset & Fermi Ratio CLI
+# Real-World Scale 269 Dataset, Embed Widget & Fermi Ratio CLI (v2.0.0)
 
-Open-source JSON dataset of **247 verified real-world metric dimensions** spanning everyday objects, prehistoric megafauna, world landmarks, vehicles, equal-area country/state footprints (`km²`), and Solar System bodies (`m`), extracted from the interactive 3D browser game **[Play Size Comparison](https://playsizecomparison.com/)**.
+Open-source **CC0 1.0** dataset of **269 verified real-world physical measurements** (185 linear objects, animals, dinosaurs, skyscrapers, ships, vehicles & NASA planetary bodies in meters + 84 Lambert Azimuthal Equal-Area countries, islands & US states in `km²`), powering **[Play Size Comparison](https://playsizecomparison.com/)** (100% free, zero display ads, no login).
 
-## Live Interactive 3D Modes
+- **Live Dataset Explorer & Embed Playground:** https://soler-yang.github.io/real-world-scale-247/
+- **Downloads:** [`data/scale-269.json`](data/scale-269.json) · [`data/scale-269.csv`](data/scale-269.csv) (legacy [`data/scale-247.json`](data/scale-247.json) retained)
 
-- **[Play Size Comparison (Daily 3D Scale Game)](https://playsizecomparison.com/)** — Compare 247 orthographic 3D models side-by-side in real metric proportions.
-- **[Fermi Estimation Game (Blind-Eye 3D Ratio Mode)](https://playsizecomparison.com/fermi-estimation-game)** — Estimate exact multipliers on a logarithmic slider before revealing the side-by-side 3D scene.
-- **[Country Size Comparison Game (True Equal-Area km²)](https://playsizecomparison.com/country-size-comparison-game)** — Escape Web Mercator distortion across 84 countries, territories, and US states.
-- **[Dinosaur Size Comparison Game (14 Prehistoric 3D Models)](https://playsizecomparison.com/dinosaur-size-comparison-game)** — Compare *Velociraptor*, *T. rex*, *Spinosaurus*, *Brachiosaurus*, *Argentinosaurus*, *Megalodon*, and *Titanoboa* in 1:1 3D beside humans and school buses (part of the live site's 269 orthographic 3D models).
-- **[Planet & Space Size Comparison Game](https://playsizecomparison.com/planet-size-comparison-game)** — Compare Ceres, Earth's Moon, Mars, Earth, Jupiter, Saturn's rings, and the Sun.
+## 1-Line Ad-Free Classroom & Blog Embed (`<iframe>`)
 
-## Quick Start (Zero Dependencies)
+Embed any 1:1 3D visual scale comparison or height chart directly inside lessons, STEM worksheets, or articles via **[Play Size Comparison Embed Builder](https://playsizecomparison.com/embed)** (zero ads, zero tracking popups):
+
+```html
+<iframe
+  src="https://playsizecomparison.com/embed#embed=school-bus,blue-whale"
+  width="100%"
+  height="540"
+  style="border:0;border-radius:14px;"
+  loading="lazy"
+  title="Blue Whale vs School Bus — True 1:1 3D Size Comparison">
+</iframe>
+```
+
+## Interactive 1:1 Visual Tools & Modes
+
+- **[Play Size Comparison — Daily 5 & 2–5 Object 1:1 3D Lab](https://playsizecomparison.com/)** — Compare 269 orthographic 3D models at exact real-world proportions (includes Broadcast/Classroom Live Timer mode).
+- **[Visual Height Comparison Chart (2–10 People + 3D Refs)](https://playsizecomparison.com/height-comparison-chart)** — Compare up to 10 silhouettes with 12 national survey averages, 32 celebrity/historical presets, up to 3 simultaneous 3D animal/landmark overlays, and 1200×630 PNG export.
+- **[Custom 3D Box & Dimension Visualizer (mm/cm/m/in/ft)](https://playsizecomparison.com/custom-size-comparison)** — Visualize up to 5 custom L×W×H boxes side-by-side with exact volume ratios and shareable `#custom=` links.
+- **[Country Size Comparison (84 LAEA Equal-Area Overlay & Rotate)](https://playsizecomparison.com/country-size-comparison-game)** — Stack and rotate true-area country relief maps to remove Web Mercator distortion.
+- **[Dinosaur & Prehistoric Megafauna Scale](https://playsizecomparison.com/dinosaur-size-comparison-game)** · **[Planet & Solar System Scale](https://playsizecomparison.com/planet-size-comparison-game)** · **[Fictional & Mythic Titans Arena](https://playsizecomparison.com/fictional-size-comparison-game)** · **[30-Day Archive & Custom Quiz Builder](https://playsizecomparison.com/archive)**.
+- **Multilingual Editions:** [English](https://playsizecomparison.com/) · [Português](https://playsizecomparison.com/pt) · [Español](https://playsizecomparison.com/es) · [Deutsch](https://playsizecomparison.com/de) · [Français](https://playsizecomparison.com/fr) · [日本語](https://playsizecomparison.com/ja).
+
+## Quick Start CLI (Zero Dependencies)
 
 ```bash
 node bin/compare-scale.mjs sun earth
-# The Sun (1,392,700,000 m) is 109.30x Planet Earth (12,742,000 m)
-
-node bin/compare-scale.mjs alaska texas
-# Alaska (US State) (1,723,337 km2) is 2.48x Texas (US State) (695,662 km2)
+node bin/compare-scale.mjs greenland dr-congo
+node bin/compare-scale.mjs school-bus blue-whale
 ```
 
-## Deep-Dive Scale Reference Guides
+## Primary Measurement Sources
 
-- [Sun vs. Earth and Jupiter Size Comparison](https://playsizecomparison.com/guides/sun-vs-earth-and-jupiter-size-comparison)
-- [Texas and Alaska vs. Europe True Land Area](https://playsizecomparison.com/guides/texas-and-alaska-vs-europe-size-comparison)
-- [Why Mercator Maps Lie About Greenland and Africa](https://playsizecomparison.com/guides/mercator-projection-country-size-myths)
-- [Moose Size Comparison to Human & Car (1:1 3D Scale)](https://playsizecomparison.com/guides/moose-size-comparison-to-human-and-car)
-- [Titanoboa Prehistoric Snake Size Comparison](https://playsizecomparison.com/guides/titanoboa-size-comparison-prehistoric-snake)
+NASA Planetary Fact Sheets, Natural Earth equal-area boundaries, CTBUH Skyscraper Center, NOAA Fisheries, Field Museum fossil mounts, and ISO/sports federation rulebooks.
 
 ## License
 
-Code released under the [MIT License](LICENSE); factual metric measurements in `data/scale-247.json` are dedicated to the public domain (CC0 1.0).
+Code released under the [MIT License](LICENSE); factual measurements in `data/scale-269.json` and `data/scale-269.csv` are dedicated to the public domain (**CC0 1.0**).

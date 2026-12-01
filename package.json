@@ -1,11 +1,11 @@
 {
   "name": "real-world-scale-247",
-  "version": "1.0.0",
-  "description": "Curated 247-item metric scale dataset (objects, prehistoric fauna, skyscrapers, equal-area countries, planets & stars) and Fermi ratio CLI.",
+  "version": "2.0.0",
+  "description": "CC0 269-item verified real-world metric scale dataset (185 orthographic objects/dinosaurs/landmarks/planets + 84 equal-area countries/states), Fermi CLI, and 1-line ad-free iframe embed reference.",
   "type": "module",
   "bin": {
     "compare-scale": "./bin/compare-scale.mjs"
   },
   "license": "MIT",
-  "homepage": "https://playsizecomparison.com"
+  "homepage": "https://playsizecomparison.com/"
 }
