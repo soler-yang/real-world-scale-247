@@ -1,7 +1,7 @@
 {
   "name": "real-world-scale-247",
-  "version": "2.0.0",
-  "description": "CC0 269-item verified real-world metric scale dataset (185 orthographic objects/dinosaurs/landmarks/planets + 84 equal-area countries/states), Fermi CLI, and 1-line ad-free iframe embed reference.",
+  "version": "3.0.0",
+  "description": "Open-source real-world metric scale datasets (269 core 3D/LAEA items + Wave 2 mattress, dog breed, JRC GHSL 30-city, dated laptop chassis & SRD 5.2.1 size tables), Fermi CLI, and ad-free 1:1 embed reference.",
   "type": "module",
   "bin": {
     "compare-scale": "./bin/compare-scale.mjs"

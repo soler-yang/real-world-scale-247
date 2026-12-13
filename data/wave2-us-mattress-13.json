@@ -1,0 +1,86 @@
+{
+  "dataset": "US Mattress Nominal Sizes (13 entries)",
+  "license": "CC0 1.0 (factual measurements)",
+  "tool_url": "https://playsizecomparison.com/bed-size-comparison",
+  "federal_crib_reference": "16 CFR 1241 (minimum full-size crib mattress width 27.25 in)",
+  "entries": [
+    {
+      "id": "crib",
+      "name": "Crib",
+      "w": 28,
+      "l": 52
+    },
+    {
+      "id": "twin",
+      "name": "Twin",
+      "w": 38,
+      "l": 75
+    },
+    {
+      "id": "twin-xl",
+      "name": "Twin XL",
+      "w": 38,
+      "l": 80
+    },
+    {
+      "id": "full",
+      "name": "Full",
+      "w": 54,
+      "l": 75
+    },
+    {
+      "id": "full-xl",
+      "name": "Full XL",
+      "w": 54,
+      "l": 80
+    },
+    {
+      "id": "queen",
+      "name": "Queen",
+      "w": 60,
+      "l": 80
+    },
+    {
+      "id": "olympic",
+      "name": "Olympic Queen",
+      "w": 66,
+      "l": 80
+    },
+    {
+      "id": "king",
+      "name": "King",
+      "w": 76,
+      "l": 80
+    },
+    {
+      "id": "cal",
+      "name": "California King",
+      "w": 72,
+      "l": 84
+    },
+    {
+      "id": "split",
+      "name": "Split King",
+      "w": 76,
+      "l": 80
+    },
+    {
+      "id": "wyoming",
+      "name": "Wyoming King",
+      "w": 84,
+      "l": 84
+    },
+    {
+      "id": "texas",
+      "name": "Texas King",
+      "w": 80,
+      "l": 98
+    },
+    {
+      "id": "alaskan",
+      "name": "Alaskan King",
+      "w": 108,
+      "l": 108
+    }
+  ]
+}

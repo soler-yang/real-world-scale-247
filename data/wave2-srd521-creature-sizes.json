@@ -1,0 +1,45 @@
+{
+  "dataset": "5E Creature Size & Combat Control Space (SRD 5.2.1)",
+  "license": "CC-BY-4.0",
+  "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+  "disclaimer": "Unofficial 5E-compatible dataset, not affiliated with Wizards of the Coast.",
+  "tool_url": "https://playsizecomparison.com/dnd-size-chart",
+  "entries": [
+    {
+      "id": "tiny",
+      "name": "Tiny",
+      "side": 0.5,
+      "carry": 7.5
+    },
+    {
+      "id": "small",
+      "name": "Small",
+      "side": 1,
+      "carry": 15
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "side": 1,
+      "carry": 15
+    },
+    {
+      "id": "large",
+      "name": "Large",
+      "side": 2,
+      "carry": 30
+    },
+    {
+      "id": "huge",
+      "name": "Huge",
+      "side": 3,
+      "carry": 60
+    },
+    {
+      "id": "gargantuan",
+      "name": "Gargantuan",
+      "side": 4,
+      "carry": 120
+    }
+  ]
+}

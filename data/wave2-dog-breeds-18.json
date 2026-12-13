@@ -1,0 +1,630 @@
+{
+  "dataset": "16 Dog Breeds + Gray Wolf + Maine Coon Withers Height Reference",
+  "license": "CC0 1.0 (factual measurements; primary kennel & zoological sources retained)",
+  "tool_url": "https://playsizecomparison.com/dog-size-comparison",
+  "count": 18,
+  "entries": [
+    {
+      "id": "chihuahua",
+      "name": "Chihuahua",
+      "size_class": "Toy",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            12.7,
+            20.32
+          ],
+          "bodyLengthCm": null,
+          "weightKg": [
+            1,
+            3
+          ]
+        },
+        "female": {
+          "withersCm": [
+            12.7,
+            20.32
+          ],
+          "bodyLengthCm": null,
+          "weightKg": [
+            1,
+            3
+          ]
+        },
+        "sharedLimits": true
+      },
+      "sources": {
+        "height": "https://www.akc.org/dog-breeds/chihuahua/",
+        "weight": "https://www.fci.be/Nomenclature/Standards/218g09-en.pdf"
+      },
+      "withers_cm": 16.51
+    },
+    {
+      "id": "french-bulldog",
+      "name": "French Bulldog",
+      "size_class": "Small",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            27,
+            35
+          ],
+          "weightKg": [
+            9,
+            14
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            24,
+            32
+          ],
+          "weightKg": [
+            8,
+            13
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.fci.be/Nomenclature/Standards/101g09-en.pdf"
+      }
+    },
+    {
+      "id": "corgi",
+      "name": "Pembroke Welsh Corgi",
+      "size_class": "Small",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            25,
+            30
+          ],
+          "weightKg": [
+            10,
+            12
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            25,
+            30
+          ],
+          "weightKg": [
+            9,
+            11
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.fci.be/Nomenclature/Standards/039g01-en.pdf"
+      }
+    },
+    {
+      "id": "beagle",
+      "name": "Beagle",
+      "size_class": "Medium",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            33.02,
+            38.1
+          ],
+          "weightKg": [
+            9.0718474,
+            13.6077711
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            33.02,
+            38.1
+          ],
+          "weightKg": [
+            9.0718474,
+            13.6077711
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.akc.org/dog-breeds/beagle/"
+      }
+    },
+    {
+      "id": "shiba-inu",
+      "name": "Shiba Inu",
+      "size_class": "Medium",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            36.83,
+            41.91
+          ],
+          "weightKg": [
+            7.71107029,
+            10.43262451
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            34.29,
+            39.37
+          ],
+          "weightKg": [
+            7.71107029,
+            10.43262451
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "height": "https://www.akc.org/dog-breeds/shiba-inu/",
+        "weight": "https://www.akc.org/expert-advice/nutrition/breed-weight-chart/"
+      }
+    },
+    {
+      "id": "dachshund",
+      "name": "Dachshund",
+      "size_class": "Small",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            20.32,
+            22.86
+          ],
+          "weightKg": [
+            7.25747792,
+            14.51495584
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            20.32,
+            22.86
+          ],
+          "weightKg": [
+            7.25747792,
+            14.51495584
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.akc.org/dog-breeds/dachshund/"
+      }
+    },
+    {
+      "id": "border-collie",
+      "name": "Border Collie",
+      "size_class": "Medium",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            48.26,
+            55.88
+          ],
+          "weightKg": [
+            13.6077711,
+            24.94758035
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            45.72,
+            53.34
+          ],
+          "weightKg": [
+            13.6077711,
+            24.94758035
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.akc.org/dog-breeds/border-collie/"
+      }
+    },
+    {
+      "id": "standard-poodle",
+      "name": "Standard Poodle",
+      "size_class": "Medium",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            45,
+            60
+          ],
+          "weightKg": [
+            27.2155422,
+            31.7514659
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            45,
+            60
+          ],
+          "weightKg": [
+            18.1436948,
+            22.6796185
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "height": "https://www.fci.be/Nomenclature/Standards/172g09-en.pdf",
+        "weight": "https://www.akc.org/dog-breeds/poodle-standard/"
+      }
+    },
+    {
+      "id": "labrador-retriever",
+      "name": "Labrador Retriever",
+      "size_class": "Large",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            57.15,
+            62.23
+          ],
+          "weightKg": [
+            29.48350405,
+            36.2873896
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            54.61,
+            59.69
+          ],
+          "weightKg": [
+            24.94758035,
+            31.7514659
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.akc.org/dog-breeds/labrador-retriever/"
+      }
+    },
+    {
+      "id": "golden-retriever",
+      "name": "Golden Retriever",
+      "size_class": "Large",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            58.42,
+            60.96
+          ],
+          "weightKg": [
+            29.48350405,
+            34.01942775
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            54.61,
+            57.15
+          ],
+          "weightKg": [
+            24.94758035,
+            29.48350405
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.akc.org/dog-breeds/golden-retriever/"
+      }
+    },
+    {
+      "id": "german-shepherd",
+      "name": "German Shepherd",
+      "size_class": "Large",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            60,
+            65
+          ],
+          "bodyLengthCm": null,
+          "weightKg": [
+            30,
+            40
+          ]
+        },
+        "female": {
+          "withersCm": [
+            55,
+            60
+          ],
+          "bodyLengthCm": null,
+          "weightKg": [
+            22,
+            32
+          ]
+        }
+      },
+      "sources": {
+        "height": "https://www.fci.be/Nomenclature/Standards/166g01-en.pdf",
+        "weight": "https://www.fci.be/Nomenclature/Standards/166g01-en.pdf"
+      },
+      "withers_cm": 62.5
+    },
+    {
+      "id": "siberian-husky",
+      "name": "Siberian Husky",
+      "size_class": "Large",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            53.5,
+            60
+          ],
+          "weightKg": [
+            20.5,
+            28
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            50.5,
+            56
+          ],
+          "weightKg": [
+            15.5,
+            23
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.fci.be/Nomenclature/Standards/270g05-en.pdf"
+      }
+    },
+    {
+      "id": "rottweiler",
+      "name": "Rottweiler",
+      "size_class": "Large",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            60.96,
+            68.58
+          ],
+          "weightKg": [
+            43.09127515,
+            61.23496995
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            55.88,
+            63.5
+          ],
+          "weightKg": [
+            36.2873896,
+            45.359237
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.akc.org/dog-breeds/rottweiler/"
+      }
+    },
+    {
+      "id": "cane-corso",
+      "name": "Cane Corso",
+      "size_class": "Large",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            64,
+            68
+          ],
+          "weightKg": [
+            45,
+            50
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            60,
+            64
+          ],
+          "weightKg": [
+            40,
+            45
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "standard": "https://www.fci.be/Nomenclature/Standards/343g02-en.pdf"
+      }
+    },
+    {
+      "id": "great-dane",
+      "name": "Great Dane",
+      "size_class": "Giant",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            80,
+            90
+          ],
+          "bodyLengthCm": null,
+          "weightKg": [
+            63.5029318,
+            79.37866475
+          ]
+        },
+        "female": {
+          "withersCm": [
+            72,
+            84
+          ],
+          "bodyLengthCm": null,
+          "weightKg": [
+            49.8951607,
+            63.5029318
+          ]
+        }
+      },
+      "sources": {
+        "height": "https://www.fci.be/Nomenclature/Standards/235g02-en.pdf",
+        "weight": "https://www.akc.org/dog-breeds/great-dane/"
+      },
+      "withers_cm": 85
+    },
+    {
+      "id": "irish-wolfhound",
+      "name": "Irish Wolfhound",
+      "size_class": "Giant",
+      "length_axis": "nose-to-rump",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            78.74,
+            93.472
+          ],
+          "weightKg": [
+            48.53438359,
+            78.01788764
+          ],
+          "bodyLengthCm": null
+        },
+        "female": {
+          "withersCm": [
+            74.93,
+            87.122
+          ],
+          "weightKg": [
+            44.45205226,
+            68.0388555
+          ],
+          "bodyLengthCm": null
+        }
+      },
+      "sources": {
+        "adults": "https://iwclubofamerica.org/puppy-growth",
+        "standard": "https://www.akc.org/dog-breeds/irish-wolfhound/"
+      }
+    },
+    {
+      "id": "gray-wolf",
+      "name": "Gray Wolf",
+      "size_class": "Wild canid",
+      "length_axis": "nose-to-sacrococcygeal-joint",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            65,
+            92
+          ],
+          "bodyLengthCm": [
+            95,
+            151
+          ],
+          "weightKg": [
+            45.359237,
+            58.9670081
+          ]
+        },
+        "female": {
+          "withersCm": [
+            61,
+            85
+          ],
+          "bodyLengthCm": [
+            112,
+            145
+          ],
+          "weightKg": [
+            36.2873896,
+            49.8951607
+          ]
+        }
+      },
+      "sources": {
+        "ranges": "https://www.nps.gov/aboutus/foia/upload/YELL_1155M_Wolf_ForWeb.pdf#page=7",
+        "weight": "https://www.nps.gov/yell/learn/nature/wolf.htm",
+        "growth": "https://press.uchicago.edu/ucp/books/book/chicago/Y/bo60080807.html"
+      },
+      "withers_cm": 81,
+      "body_length_cm": 135
+    },
+    {
+      "id": "maine-coon",
+      "name": "Maine Coon",
+      "size_class": "Large cat",
+      "length_axis": "nose-to-tail-base",
+      "measurements": {
+        "male": {
+          "withersCm": [
+            25,
+            41
+          ],
+          "weightKg": [
+            5.44310844,
+            6.80388555
+          ],
+          "bodyLengthCm": [
+            48.26,
+            76.2
+          ]
+        },
+        "female": {
+          "withersCm": [
+            25,
+            35
+          ],
+          "weightKg": [
+            4.08233133,
+            5.44310844
+          ],
+          "bodyLengthCm": [
+            48.26,
+            76.2
+          ]
+        }
+      },
+      "sources": {
+        "weight": "https://cfa.org/maine-coon-cat-article/",
+        "height": "https://www.royalcanin.com/fr/cats/breeds/maine-coon/maine-coon-size",
+        "length": "https://www.petobesityprevention.org/weight-comparison/american-maine-coon"
+      }
+    }
+  ]
+}
